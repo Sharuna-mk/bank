@@ -61,35 +61,30 @@ function signup(){
 }
 
 //home
-
 function deposit() {
-
-    amount = amnt.value
-    const acntnum = acnt.value
-    amount = Math.floor(amount)
+    let amount = Number(amnt.value); 
+    const acntnum = acnt.value;
+    amount = Math.floor(amount);
 
     if (acntnum in localStorage) {
-        const account = JSON.parse(localStorage.getItem(acntnum))
-        if (amount <= 0) {
-            alert("Please enter amount correctly")
-        }
-        else {
+        const account = JSON.parse(localStorage.getItem(acntnum));
+        account.balance = Number(account.balance) || 0; // ensure numeric balance
 
+        if (amount <= 0) {
+            alert("Please enter amount correctly");
+        } else {
             account.balance += amount;
-            localStorage.setItem(acntnum, JSON.stringify(account))
-            alert("amount added successfully");
+            localStorage.setItem(acntnum, JSON.stringify(account));
+            alert("Amount added successfully");
 
             depres.innerHTML = `<p class="text-dark mt-3 fw-bold">
-                              your current balance is ${account.balance}<p>`
+                                  Your current balance is ${account.balance}</p>`;
         }
+    } else {
+        alert("Please enter valid account number");
     }
-
-    else {
-        alert("please enter valid acnt no")
-    }
-
-
 }
+
 
 
 
