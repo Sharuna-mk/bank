@@ -1,0 +1,15 @@
+#reg,
+#sign {
+    width: 50vh !important;
+    border-radius: 50px;
+    background: #ecf0f3 !important;
+    box-shadow: 25px 25px 49px #c9cccf,
+        -25px -25px 49px #ffffff;
+}
+
+input {
+    border-radius: 50px;
+    background: #ecf0f3 !important;
+    box-shadow: inset 25px 25px 49px #d6d6d6,
+        inset -25px -25px 49px #ffffff;
+}

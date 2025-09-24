@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bank</title>
+    <link rel="icon" type="image/png" href="images/bank-icon.png">
+
+    <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <!-- css -->
+    <link rel="stylesheet" href="./style.css">
+    <!-- fontawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body style="background-color: aliceblue;">
+    <div class="container">
+        <div class="row mt-5">
+            <div class="col-4">
+
+            </div>
+            <div id="reg" class="col-4 text-center" style="background-color: rgb(237, 235, 235);">
+                <img src="./images/reg.png" alt="" class="" width="85vh" height="85vh" style="margin-top: 50px;">
+
+                <h3 class="text-secondary mt-2 text-center">MY BANK</h3>
+                <input id="user" class="form-control rounded-pill  border-end-0 w-75 ms-5 mt-4" type="text"
+                    placeholder="Username">
+                <input id="acnt" class="form-control rounded-pill  border-end-0 w-75 ms-5 mt-4" type="text"
+                    placeholder="Account number">
+                <input id="pass" class="form-control rounded-pill  border-end-0 w-75 ms-5 mt-4" type="text"
+                    placeholder="Password">
+                <button class="btn bg-primary text-light rounded-pill w-75 me-3 mt-4" onclick="reg()">Register</button>
+                <button class="btn  text-primary rounded-pill w-75 me-3 mt-4 mb-5" onclick="sign()">Sign in</button>
+
+
+            </div>
+            <div class="col-4"></div>
+        </div>
+    </div>
+</body>
+<script src="./script.js"></script>
+
+</html>
